@@ -7,31 +7,49 @@
 <title>T Level Engineering games</title>
 <style>
 :root{--navy:#16335B;--navy2:#22497D;--amber:#E8A33D;--ink:#1F2F4D;--muted:#5A6472;--line:#D8E2EE;--bg:#F4F7FB;--card:#fff;--tint:#EEF3FA}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Arial,"Liberation Sans",Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Arial,"Liberation Sans",Helvetica,sans-serif}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 header{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;padding:calc(20px + env(safe-area-inset-top)) 18px 16px}
 header .kick{color:var(--amber);font-weight:700;font-size:.8em}header h1{margin:3px 0 2px;font-size:1.5em}header p{margin:0;color:#C3D3EA;font-size:.88em}
 .rule{height:4px;background:var(--amber)}main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+nav.jump{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px 6px}
+nav.jump b{display:block;color:var(--navy);font-size:.92em;margin-bottom:6px}
+nav.jump a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:6px 0;border-top:1px solid var(--line);color:var(--navy);text-decoration:none;font-weight:700;font-size:.92em}
+nav.jump a:first-of-type{border-top:0}nav.jump a span{color:var(--muted);font-weight:400;font-size:.88em;white-space:nowrap}
+nav.jump a:hover,nav.jump a:focus-visible{color:var(--navy2);text-decoration:underline;outline:none}
+section.pack{margin-top:28px;scroll-margin-top:12px}
+section.pack h2{margin:0 0 3px;color:var(--navy);font-size:1.2em;line-height:1.3;border-left:5px solid var(--amber);padding-left:10px}
+section.pack p.packinfo{margin:0 0 12px 15px;color:var(--muted);font-size:.86em}
 a.unit{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;min-height:84px}
 a.unit:hover,a.unit:focus-visible{border-color:var(--amber);outline:none}
 a.unit .art{flex:none;width:64px;height:64px;border-radius:12px;background:var(--tint);display:flex;align-items:center;justify-content:center}
 a.unit b{display:block;color:var(--navy);font-size:1.08em}a.unit span{color:var(--muted);font-size:.88em}
-.tip{background:#FFF6E5;border-left:5px solid var(--amber);border-radius:14px;padding:12px 16px;margin-top:20px;font-size:.92em}
+a.top{display:inline-flex;align-items:center;min-height:44px;color:var(--navy);font-size:.86em;font-weight:700}
+.tip{background:#FFF6E5;border-left:5px solid var(--amber);border-radius:14px;padding:12px 16px;margin-top:24px;font-size:.92em}
 .tip p{margin:.3em 0}
-</style></head><body>
-<header><div class="kick">Engineering Common Core (300)</div><h1>T Level Engineering games</h1><p>Pick your unit. Nothing here is marked.</p></header><div class="rule"></div>
+</style></head><body id="top">
+<header><div class="kick">Engineering Common Core (300)</div><h1>T Level Engineering games</h1><p>Hubs are grouped by the topics we teach together. Pick a topic, then a criterion. Nothing here is marked.</p></header><div class="rule"></div>
 <main>
-<!-- One index for both group sites. Every hub has a tile here, in unit order.
-     When a new hub is added, add its tile to this list and upload the same index.html to BOTH sites.
-     Never upload an index.html that leaves a tile out.
+<!-- One index for both group sites. Every hub has a tile here.
+     Tiles are grouped under the title of the integrated delivery pack that teaches them (the Units Integration
+     documents), and listed in delivery order inside each group, not in unit number order.
+     When a new hub is added, put its tile in the right group, add one to that group's count in the jump list,
+     and upload the same index.html to BOTH sites. Never upload an index.html that leaves a tile out.
      Hub files are named by unit and criterion, for example Unit_3_criterion_3.1.html, and each tile title
      says the same in words ("Unit 3, criterion 3.1"). Unit 2 keeps unit-2.html because it covers the whole unit.
      The old names (unit-3-1.html and so on) are forwarding pages for saved and personal links. Keep them. -->
-<a class="unit" href="Unit_1_criterion_1.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M12 36h20l-3-26H15z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 23h28" stroke="#E8A33D" stroke-width="2.4" stroke-dasharray="4 3"/></svg></span>
-<span><b>Unit 1, criterion 1.1</b><span>Design principles and methodologies. Core Paper 2.</span></span></a>
-<a class="unit" href="unit-2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 22h36" stroke="#16335B" stroke-width="2.4"/><circle cx="10" cy="22" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/><circle cx="22" cy="22" r="4" fill="#E8A33D"/><circle cx="34" cy="22" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/></svg></span>
-<span><b>Unit 2 games hub</b><span>Engineering and manufacturing past, present and future. Core Paper 2.</span></span></a>
-<a class="unit" href="Unit_3_criterion_3.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="4" width="24" height="11" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M5 39h24V21H17v9H5z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 30v9" stroke="#16335B" stroke-width="1.4" stroke-dasharray="2.5 2"/><path d="M36 4v38" stroke="#E8A33D" stroke-width="2" stroke-dasharray="7 2 2 2"/><path d="M17 4v11" stroke="#16335B" stroke-width="1.6"/></svg></span>
-<span><b>Unit 3, criterion 3.1</b><span>Engineering drawings and technical information. Core Paper 2.</span></span></a>
+<nav class="jump" aria-label="Topics">
+<b>Topics</b>
+<a href="#electrical">Electrical, electronic, mechatronic and control systems <span>7 hubs</span></a>
+<a href="#context">Engineering context and innovation <span>1 hub</span></a>
+<a href="#design">Design, representation and manufacture <span>5 hubs</span></a>
+<a href="#business">Business, projects and professional practice <span>9 hubs</span></a>
+<a href="#safety">Health, safety and human factors <span>7 hubs</span></a>
+</nav>
+
+<section class="pack" id="electrical" aria-labelledby="h-electrical">
+<h2 id="h-electrical">Electrical, electronic, mechatronic and control systems</h2>
+<p class="packinfo">Units 8, 9 and 10. Units 8 and 9 are in Core Paper 1; Unit 10 is in Core Paper 2.</p>
 <a class="unit" href="Unit_8_criterion_8.1_part_1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 22h10M30 22h10" stroke="#16335B" stroke-width="2.4"/><rect x="14" y="16" width="16" height="12" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M8 34q7-10 14 0t14 0" fill="none" stroke="#E8A33D" stroke-width="2.4"/></svg></span>
 <span><b>Unit 8, criterion 8.1 (part 1 of 3)</b><span>Principles of electrical and electronic systems. Core Paper 1.</span></span></a>
 <a class="unit" href="Unit_8_criterion_8.1_part_2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 12h10M30 12h10" stroke="#16335B" stroke-width="2.4"/><rect x="14" y="7" width="16" height="10" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M6 24v15h33" fill="none" stroke="#16335B" stroke-width="1.8"/><path d="M6 39C12 28 20 25 38 24" fill="none" stroke="#E8A33D" stroke-width="2.4"/></svg></span>
@@ -42,7 +60,80 @@ a.unit b{display:block;color:var(--navy);font-size:1.08em}a.unit span{color:var(
 <span><b>Unit 9, criterion 9.1 and Unit 10, criterion 10.2</b><span>Components, sensors and actuators. Core Paper 1 and Core Paper 2.</span></span></a>
 <a class="unit" href="Unit_9_criterion_9.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 5v34M39 5v34" stroke="#16335B" stroke-width="2.4"/><path d="M5 15h8M17 15h7M31 15h8M5 31h8M17 31h22" stroke="#16335B" stroke-width="2"/><path d="M13 9v12M17 9v12M13 25v12M17 25v12M11 37l8-12" stroke="#16335B" stroke-width="2.2"/><path d="M26 9q-4 6 0 12M29 9q4 6 0 12" fill="none" stroke="#E8A33D" stroke-width="2.4"/></svg></span>
 <span><b>Unit 9, criterion 9.2</b><span>Programmable logic controllers. Core Paper 1.</span></span></a>
+<a class="unit" href="Unit_9_criterion_9.3.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="16" width="24" height="16" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M17 16v16" stroke="#16335B" stroke-width="3.2"/><path d="M17 24h23" stroke="#16335B" stroke-width="2.6"/><path d="M10 5v9" stroke="#E8A33D" stroke-width="2.4"/><path d="M6.5 10.5L10 14l3.5-3.5" fill="none" stroke="#E8A33D" stroke-width="2.4" stroke-linejoin="round"/><path d="M33 34v6M30 37h6" stroke="#E8A33D" stroke-width="2.2"/></svg></span>
+<span><b>Unit 9, criterion 9.3</b><span>Hydraulics and pneumatics. Core Paper 1.</span></span></a>
+<a class="unit" href="Unit_10_criterion_10.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="9" cy="15" r="4" fill="none" stroke="#16335B" stroke-width="2.2"/><rect x="16" y="9" width="11" height="12" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M1 15h4M13 15h3M27 15h15" stroke="#16335B" stroke-width="2.2"/><path d="M36 15v18H9v-14" fill="none" stroke="#E8A33D" stroke-width="2.4" stroke-linejoin="round"/><path d="M6 22l3-3 3 3" fill="none" stroke="#E8A33D" stroke-width="2.2"/></svg></span>
+<span><b>Unit 10, criterion 10.1</b><span>Control system theory: system diagrams, process blocks, open and closed loop. Core Paper 2.</span></span></a>
+<a class="top" href="#top">Back to topics</a>
+</section>
+
+<section class="pack" id="context" aria-labelledby="h-context">
+<h2 id="h-context">Engineering context and innovation</h2>
+<p class="packinfo">Unit 2. Core Paper 2.</p>
+<a class="unit" href="unit-2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 22h36" stroke="#16335B" stroke-width="2.4"/><circle cx="10" cy="22" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/><circle cx="22" cy="22" r="4" fill="#E8A33D"/><circle cx="34" cy="22" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/></svg></span>
+<span><b>Unit 2 games hub</b><span>Engineering and manufacturing past, present and future (2.1 to 2.3). Core Paper 2.</span></span></a>
+<a class="top" href="#top">Back to topics</a>
+</section>
+
+<section class="pack" id="design" aria-labelledby="h-design">
+<h2 id="h-design">Design, representation and manufacture</h2>
+<p class="packinfo">Units 1 and 3. Core Paper 2.</p>
+<a class="unit" href="Unit_1_criterion_1.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M12 36h20l-3-26H15z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M8 23h28" stroke="#E8A33D" stroke-width="2.4" stroke-dasharray="4 3"/></svg></span>
+<span><b>Unit 1, criterion 1.1</b><span>Design principles and methodologies. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_3_criterion_3.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="4" width="24" height="11" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M5 39h24V21H17v9H5z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M11 30v9" stroke="#16335B" stroke-width="1.4" stroke-dasharray="2.5 2"/><path d="M36 4v38" stroke="#E8A33D" stroke-width="2" stroke-dasharray="7 2 2 2"/><path d="M17 4v11" stroke="#16335B" stroke-width="1.6"/></svg></span>
+<span><b>Unit 3, criterion 3.1</b><span>Engineering drawings and technical information. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_3_criterion_3.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 24v14M38 24v14" stroke="#16335B" stroke-width="2"/><path d="M6 31h32" stroke="#16335B" stroke-width="2"/><path d="M6 31l6-3.5v7zM38 31l-6-3.5v7z" fill="#16335B"/><text x="22" y="19" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#E8A33D">&#177;0.1</text></svg></span>
+<span><b>Unit 3, criterion 3.2</b><span>Dimensions and tolerancing on engineering drawings. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_1_criterion_1.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="18" cy="19" r="8" fill="none" stroke="#16335B" stroke-width="2.4"/><circle cx="18" cy="19" r="2.8" fill="#16335B"/><path d="M18 6v5M18 27v5M5 19h5M26 19h5M8.8 9.8l3.5 3.5M23.7 24.7l3.5 3.5M8.8 28.2l3.5-3.5M23.7 13.3l3.5-3.5" stroke="#16335B" stroke-width="2.4"/><path d="M28 30l10 10" stroke="#E8A33D" stroke-width="4" stroke-linecap="round"/></svg></span>
+<span><b>Unit 1, criterion 1.2</b><span>Maintenance, repair and installation. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_1_criterion_1.3.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 38V20l9 6v-6l9 6v-6l9 6V7h7v31z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M9 33h5M17 33h5M25 33h5" stroke="#E8A33D" stroke-width="2.6"/></svg></span>
+<span><b>Unit 1, criterion 1.3</b><span>Approaches to manufacturing, processing and control. Core Paper 2.</span></span></a>
+<a class="top" href="#top">Back to topics</a>
+</section>
+
+<section class="pack" id="business" aria-labelledby="h-business">
+<h2 id="h-business">Business, projects and professional practice</h2>
+<p class="packinfo">Units 13, 15 and 17, with criteria 14.1 and 14.2. Core Paper 2.</p>
 <a class="unit" href="Unit_13_criterion_13.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 39h36" stroke="#16335B" stroke-width="2.4"/><rect x="7" y="27" width="7" height="12" fill="none" stroke="#16335B" stroke-width="2.4"/><rect x="18" y="19" width="7" height="20" fill="none" stroke="#16335B" stroke-width="2.4"/><rect x="29" y="10" width="7" height="29" fill="#E8A33D"/><path d="M6 17l10-6 8 4 12-10" fill="none" stroke="#E8A33D" stroke-width="2.4" stroke-linejoin="round"/></svg></span>
 <span><b>Unit 13, criterion 13.1</b><span>Principles of commercial operations and markets. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_13_criterion_13.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="14" width="34" height="23" rx="3" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M16 14V9h12v5" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M5 24h34" stroke="#E8A33D" stroke-width="2.4"/><rect x="19" y="21" width="6" height="6" rx="1" fill="#E8A33D"/></svg></span>
+<span><b>Unit 13, criterion 13.2</b><span>Business and commercial practices. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_13_criterion_13.3.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><text x="15" y="33" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#16335B">&#163;</text><path d="M26 36l5-8 4 3 6-11" fill="none" stroke="#E8A33D" stroke-width="2.4" stroke-linejoin="round"/><path d="M37 20h4v4" fill="none" stroke="#E8A33D" stroke-width="2.2"/></svg></span>
+<span><b>Unit 13, criterion 13.3</b><span>Financial and economic concepts. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_15_criterion_15.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="5" y="24" width="15" height="14" fill="none" stroke="#16335B" stroke-width="2.4"/><rect x="24" y="24" width="15" height="14" fill="none" stroke="#16335B" stroke-width="2.4"/><rect x="14.5" y="7" width="15" height="14" fill="#E8A33D"/><path d="M12.5 24v5M31.5 24v5" stroke="#16335B" stroke-width="2"/></svg></span>
+<span><b>Unit 15, criterion 15.1</b><span>Stock and inventory management. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_15_criterion_15.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 5v33h33" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M11 10l8 9 8 5 10 8" fill="none" stroke="#E8A33D" stroke-width="2.6" stroke-linejoin="round"/><circle cx="11" cy="10" r="2.6" fill="#16335B"/><circle cx="37" cy="32" r="2.6" fill="#16335B"/></svg></span>
+<span><b>Unit 15, criterion 15.2</b><span>Asset management and control. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_17_criterion_17.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M6 5v34" stroke="#16335B" stroke-width="2.4"/><rect x="9" y="9" width="14" height="6" fill="#16335B"/><rect x="17" y="19" width="16" height="6" fill="#E8A33D"/><rect x="26" y="29" width="13" height="6" fill="#16335B"/></svg></span>
+<span><b>Unit 17, criterion 17.1</b><span>Principles of project management. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_17_criterion_17.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="15" cy="14" r="5.5" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M5 36c0-8 4.5-12 10-12s10 4 10 12" fill="none" stroke="#16335B" stroke-width="2.4"/><circle cx="31" cy="17" r="4.5" fill="#E8A33D"/><path d="M23 36c1-6.5 3.5-10 8-10s7 3.5 8 10" fill="none" stroke="#E8A33D" stroke-width="2.4"/></svg></span>
+<span><b>Unit 17, criterion 17.2 and Unit 14, criterion 14.1</b><span>Roles and responsibilities in projects, and professional conduct. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_17_criterion_17.3.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M10 20l9-8M10 24l9 8M25 12l9 8M25 32l9-8" stroke="#16335B" stroke-width="2"/><path d="M10 20l9-8h6l9 8" fill="none" stroke="#E8A33D" stroke-width="2.6" stroke-linejoin="round"/><circle cx="7" cy="22" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/><circle cx="22" cy="10" r="4" fill="#E8A33D"/><circle cx="22" cy="34" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/><circle cx="37" cy="22" r="4" fill="#fff" stroke="#16335B" stroke-width="2.4"/></svg></span>
+<span><b>Unit 17, criterion 17.3</b><span>Project planning and control. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_14_criterion_14.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M4 39h9v-8h9v-8h9v-8h9" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M33 11V3M29 7l4-4 4 4" fill="none" stroke="#E8A33D" stroke-width="2.4" stroke-linejoin="round"/></svg></span>
+<span><b>Unit 14, criterion 14.2</b><span>Continuous professional development and professional recognition. Core Paper 2.</span></span></a>
+<a class="top" href="#top">Back to topics</a>
+</section>
+
+<section class="pack" id="safety" aria-labelledby="h-safety">
+<h2 id="h-safety">Health, safety and human factors</h2>
+<p class="packinfo">Unit 12, with criterion 14.3. Core Paper 2.</p>
+<a class="unit" href="Unit_12_criterion_12.1.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M9 4h18l8 8v28H9z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M27 4v8h8" fill="none" stroke="#16335B" stroke-width="2.2"/><path d="M14 17h15M14 23h15M14 29h8" stroke="#16335B" stroke-width="1.8"/><circle cx="29" cy="33" r="5" fill="#E8A33D"/></svg></span>
+<span><b>Unit 12, criterion 12.1</b><span>Key health and safety legislation. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_12_criterion_12.2.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 30a14 14 0 0 1 28 0" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M4 30h36v4H4z" fill="#16335B"/><path d="M22 16v14" stroke="#E8A33D" stroke-width="3"/><path d="M18 17h8" stroke="#E8A33D" stroke-width="2.4"/></svg></span>
+<span><b>Unit 12, criterion 12.2</b><span>Why health and safety practices matter in the workplace. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_12_criterion_12.3.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4l14 5v11c0 9-6 15-14 19C14 35 8 29 8 20V9z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M15 21l5 5 9-10" fill="none" stroke="#E8A33D" stroke-width="2.8" stroke-linejoin="round"/></svg></span>
+<span><b>Unit 12, criterion 12.3</b><span>Responsibilities for health and safety. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_12_criterion_12.4.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 5l18 32H4z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M22 16v10" stroke="#E8A33D" stroke-width="3.2"/><circle cx="22" cy="31" r="2.2" fill="#E8A33D"/></svg></span>
+<span><b>Unit 12, criterion 12.4</b><span>Risk assessment. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_12_criterion_12.5.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="20" width="24" height="19" rx="3" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M15 20v-6a7 7 0 0 1 14 0v6" fill="none" stroke="#16335B" stroke-width="2.4"/><circle cx="22" cy="28" r="2.6" fill="#E8A33D"/><path d="M22 30v4" stroke="#E8A33D" stroke-width="2.6"/></svg></span>
+<span><b>Unit 12, criterion 12.5</b><span>Health and safety in specific engineering contexts. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_14_criterion_14.3.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="20" cy="15" r="8" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M6 40c0-9 6-14 14-14s14 5 14 14" fill="none" stroke="#16335B" stroke-width="2.4"/><path d="M31 7l5-4M33 13h7M31 19l5 3" stroke="#E8A33D" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+<span><b>Unit 14, criterion 14.3</b><span>Human factors in engineering and manufacturing. Core Paper 2.</span></span></a>
+<a class="unit" href="Unit_12_criterion_12.6.html"><span class="art"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M7 37C7 19 19 8 38 6c0 19-11 31-31 31z" fill="none" stroke="#16335B" stroke-width="2.4" stroke-linejoin="round"/><path d="M7 37L27 17" stroke="#E8A33D" stroke-width="2.6" stroke-linecap="round"/></svg></span>
+<span><b>Unit 12, criterion 12.6</b><span>Environmental legislation and considerations. Core Paper 2.</span></span></a>
+<a class="top" href="#top">Back to topics</a>
+</section>
+
 <div class="tip"><p><b>Keep it on your phone.</b> iPhone: in Safari tap Share, then Add to Home Screen. Android: in Chrome tap the three dots, then Add to home screen.</p></div>
 </main></body></html>
